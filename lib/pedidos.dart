@@ -365,7 +365,7 @@ class _PedidosCRUDViewState extends State<PedidosCRUDView> {
                 DropdownButtonFormField<String>(
                   value: bodegaId,
                   decoration: const InputDecoration(
-                    labelText: "Asignar a Bodega",
+                    labelText: "Asignar a Bodega CEDI",
                   ),
                   items: bodegas
                       .map(
