@@ -63,9 +63,9 @@ class _ClientesViewState extends State<ClientesView> {
     List<List<String>> csvData = [
       ["nombre", "ciudad", "direccion", "lat", "lon", "radio"],
       [
-        "Finca La Esperanza",
+        "Finca La Esperanza de todos",
         "Espinal",
-        "Vereda San Francisco",
+        "Vereda San Francisco de asis",
         "4.1500",
         "-74.9000",
         "200",
